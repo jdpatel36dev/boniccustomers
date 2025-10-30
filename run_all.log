@@ -1,0 +1,702 @@
+/Users/jaiminpatel/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+WARN: create definition woo.wc_id failed: 406 
+WARN: create definition woo.wc_permalink failed: 406 
+WARN: create definition woo.wc_slug failed: 406 
+WARN: create definition woo.wc_type failed: 406 
+WARN: create definition woo.wc_price failed: 406 
+WARN: create definition woo.wc_regular_price failed: 406 
+WARN: create definition woo.wc_sale_price failed: 406 
+WARN: create definition woo.wc_stock_status failed: 406 
+WARN: create definition woo.wc_manage_stock failed: 406 
+WARN: create definition woo.wc_stock_quantity failed: 406 
+WARN: create definition woo.wc_dimensions failed: 406 
+WARN: create definition woo.wc_weight failed: 406 
+WARN: create definition woo.wc_tax_status failed: 406 
+WARN: create definition woo.wc_tax_class failed: 406 
+WARN: create definition woo.wc_shipping_class failed: 406 
+WARN: create definition woo.wc_attributes failed: 406 
+WARN: create definition woo.wc_categories failed: 406 
+WARN: create definition woo.wc_tags failed: 406 
+WARN: create definition woo.wc_images failed: 406 
+WARN: create definition woo.wc_variations failed: 406 
+WARN: create definition woo.wc_short_description failed: 406 
+WARN: create definition woo.wc_meta_data failed: 406 
+WARN: create definition woo.wc_upsell_ids failed: 406 
+WARN: create definition woo.wc_cross_sell_ids failed: 406 
+WARN: create definition woo.wc_raw failed: 406 
+WARN: create definition woo.usage_instructions_warnings failed: 406 
+WARN: create definition woo.product_ingredients failed: 406 
+WARN: create definition woo.gotolstoys_code failed: 406 
+WARN: create definition woo.review_text failed: 406 
+Fetching up to 0 products from WooCommerce https://bonic.co.il ...
+Fetched 334 products (all)
+Fallback images attached: 1
+Upserted Shopify product #9104618586349 for WC product 38313 - ערכת טינט LIP AND CHEEK
+Fallback images attached: 2
+Upserted Shopify product #9104618750189 for WC product 37817 - Mom’s Glow Time - ערכת אמא זוהרת
+Fallback images attached: 2
+Upserted Shopify product #9104618848493 for WC product 36542 - SunKissed Trio - קיט סמקים וברונזר
+WARN: image add failed: 422 {"errors":{"image":["Image URL is invalid"]}}
+Fallback images attached: 2
+Upserted Shopify product #9104618946797 for WC product 36537 - סומק סטיק Rose Glow
+WARN: image add failed: 422 {"errors":{"image":["Image URL is invalid"]}}
+Fallback images attached: 2
+Upserted Shopify product #9104619045101 for WC product 36532 - סומק סטיק Paradise
+SKIP CREATE: WC 34823 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 32730 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104619405549 for WC product 32741 - ערכת טיפוח 360 מסדרת bonic skincare
+Fallback images attached: 1
+Upserted Shopify product #9104619438317 for WC product 32738 - סרום עיניים מסדרת bonic 360
+Fallback images attached: 1
+Upserted Shopify product #9104619503853 for WC product 32735 - סרום פנים ויטמין סי מסדרת bonic skincare
+Fallback images attached: 1
+Upserted Shopify product #9104619569389 for WC product 31301 - ברונזר Babe
+WARN: find by wc_id failed: 429 Client Error: Too Many Requests for url: https://bonic-il.myshopify.com/admin/api/2025-07/metafields.json?owner_resource=product&namespace=woo&key=wc_id&limit=250
+SKIP CREATE: WC 31298 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104619897069 for WC product 28239 - ערכת premium glow
+Fallback images attached: 1
+Upserted Shopify product #9104619962605 for WC product 28234 - ערכת full glam
+Fallback images attached: 1
+Upserted Shopify product #9104620028141 for WC product 28231 - ערכת glow skin
+ERROR: Failed to migrate WC product 26351: Shopify product update failed: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+Fallback images attached: 0
+Upserted Shopify product #9104620191981 for WC product 26342 - ערכת juicy lips bonic
+WARN: metafield create failed for wc_slug: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: metafield create failed for wc_type: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: metafield create failed for wc_price: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: metafield create failed for wc_regular_price: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: metafield create failed for wc_categories: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: metafield create failed for wc_raw: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: could not fetch locations: 429 Client Error: Too Many Requests for url: https://bonic-il.myshopify.com/admin/api/2025-07/locations.json
+WARN: No location found; cannot set inventory levels
+SKIP CREATE: WC 26330 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 26327 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 2
+Upserted Shopify product #9104620323053 for WC product 25786 - ברונזר TAN
+WARN: metafield create failed for usage_instructions_warnings: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: metafield create failed for product_ingredients: 429 {"errors":"Exceeded 2 calls per second for api client. Reduce request rates to resume uninterrupted service."}
+WARN: could not fetch locations: 429 Client Error: Too Many Requests for url: https://bonic-il.myshopify.com/admin/api/2025-07/locations.json
+WARN: No location found; cannot set inventory levels
+SKIP CREATE: WC 25778 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104620486893 for WC product 24433 - ערכת טיפוח סדרה אדומה חומצה היאלרונית
+Fallback images attached: 1
+Upserted Shopify product #9104620552429 for WC product 24428 - סרום פנים ממצק סדרה אדומה
+Fallback images attached: 1
+Upserted Shopify product #9104621142253 for WC product 24424 - סרום לעיניים סדרה אדומה
+SKIP CREATE: WC 24420 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 24417 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104621404397 for WC product 24193 - ברונזר 05
+Fallback images attached: 1
+Upserted Shopify product #9104621469933 for WC product 24190 - ברונזר 04
+Fallback images attached: 1
+Upserted Shopify product #9104621502701 for WC product 24185 - סומק נוזלי 107 ורוד
+Fallback images attached: 1
+Upserted Shopify product #9104621568237 for WC product 24182 - סומק נוזלי 105 חום
+SKIP CREATE: WC 24178 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 24174 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104621961453 for WC product 23485 - ערכת איפור wake-up & makeup
+Fallback images attached: 1
+Upserted Shopify product #9104622092525 for WC product 21404 - זוג שמן שפתיים
+SKIP CREATE: WC 21400 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 21396 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104622354669 for WC product 20801 - bonic face
+Fallback images attached: 1
+Upserted Shopify product #9104622452973 for WC product 20798 - bonic skin
+SKIP CREATE: WC 20795 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 20792 not found in Shopify and UPDATE_EXISTING=true
+SKIP CREATE: WC 20680 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104622780653 for WC product 20675 - סט 4 עפרונות עיניים השקה
+Fallback images attached: 2
+Upserted Shopify product #9104622878957 for WC product 20670 - עפרון סגול bonic
+Fallback images attached: 2
+Upserted Shopify product #9104622944493 for WC product 20666 - עפרון כחול bonic
+WARN: image add failed: 422 {"errors":{"image":["Image URL is invalid"]}}
+Fallback images attached: 1
+Upserted Shopify product #9104623010029 for WC product 20662 - עפרון ירוק bonic
+WARN: image add failed: 422 {"errors":{"image":["Image URL is invalid"]}}
+Fallback images attached: 1
+Upserted Shopify product #9104623075565 for WC product 20658 - עפרון ניוד bonic
+Fallback images attached: 1
+Upserted Shopify product #9104623141101 for WC product 20081 - סט מברשות  Bonic to go
+Fallback images attached: 1
+Upserted Shopify product #9104623239405 for WC product 19865 - זוג ה״מאיר״
+Fallback images attached: 1
+Upserted Shopify product #9104623304941 for WC product 19848 - זוג ה״מסמיק״
+Fallback images attached: 1
+Upserted Shopify product #9104681763053 for WC product 19841 - בושם פרייבט קולקשן ROSE OUD
+Fallback images attached: 1
+Upserted Shopify product #9104623501549 for WC product 19811 - זוג שפתיים
+Fallback images attached: 1
+Upserted Shopify product #9104623599853 for WC product 19808 - זוג ה״נוצץ״
+Fallback images attached: 1
+Upserted Shopify product #9104623632621 for WC product 19803 - זוג ה״מטופח״
+Fallback images attached: 1
+Upserted Shopify product #9104623730925 for WC product 19792 - זוג עיניים
+Fallback images attached: 1
+Upserted Shopify product #9104623796461 for WC product 17953 - מייקאפ BB
+Fallback images attached: 1
+Upserted Shopify product #9104623894765 for WC product 16245 - BLUSH סומק בוניק
+SKIP CREATE: WC 16209 not found in Shopify and UPDATE_EXISTING=true
+Fallback images attached: 1
+Upserted Shopify product #9104624943341 for WC product 15534 - ערכת מוצרי שיער אלמירה
+Fallback images attached: 1
+Upserted Shopify product #9104625369325 for WC product 15526 - ערכת Hooded Eyes
+Fallback images attached: 1
+Upserted Shopify product #9104625795309 for WC product 15523 - ערכת אביב לפסח -לבנה
+Fallback images attached: 1
+Upserted Shopify product #9104626155757 for WC product 15501 - ערכת איפור  Base
+Fallback images attached: 1
+Upserted Shopify product #9104626680045 for WC product 15487 - עפרון שפתיים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104627269869 for WC product 15471 - ליפגלוס bonic
+Fallback images attached: 1
+Upserted Shopify product #9104627826925 for WC product 15424 - ערכת איפור Lips
+Fallback images attached: 1
+Upserted Shopify product #9104628154605 for WC product 15418 - ערכת איפור Eyes
+Fallback images attached: 1
+Upserted Shopify product #9104628678893 for WC product 15414 - עפרון קונסילר NUDE
+Fallback images attached: 1
+Upserted Shopify product #9104629367021 for WC product 15411 - ערכת טיפוח bonic skincare
+Fallback images attached: 1
+Upserted Shopify product #9104630218989 for WC product 15396 - קונסילר נוזלי bonic
+Fallback images attached: 1
+Upserted Shopify product #9104631070957 for WC product 15369 - מייקאפ bonic ultra cover
+Fallback images attached: 1
+Upserted Shopify product #9104632086765 for WC product 15366 - קרם לחות SPF 50 עם מקדם הגנה לעור הפנים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104632774893 for WC product 15348 - מסקרה לגבות
+Fallback images attached: 1
+Upserted Shopify product #9104633790701 for WC product 15343 - שפתון Glow kiss
+Fallback images attached: 1
+Upserted Shopify product #9104634675437 for WC product 15331 - טינט בלאש bonic
+Fallback images attached: 1
+Upserted Shopify product #9104635363565 for WC product 15336 - אבקת טרה קוטה מינרלית
+Fallback images attached: 1
+Upserted Shopify product #9104636084461 for WC product 15328 - מפיץ ריח WHITE COLLECTION
+Fallback images attached: 1
+Upserted Shopify product #9104636903661 for WC product 15310 - עפרון גבות + מברשת גולדן רוז
+Fallback images attached: 1
+Upserted Shopify product #9104638181613 for WC product 15305 - טוש אייליינר
+Fallback images attached: 1
+Upserted Shopify product #9104639066349 for WC product 15302 - אודמים עמידים bonic
+Fallback images attached: 2
+Upserted Shopify product #9104641851629 for WC product 15294 - ערכה יומיומית
+Fallback images attached: 1
+Upserted Shopify product #9104642834669 for WC product 15291 - ערכת שפתיים must have
+Fallback images attached: 1
+Upserted Shopify product #9104643227885 for WC product 15287 - שימר / הייליטר bonic
+Fallback images attached: 1
+Upserted Shopify product #9104643948781 for WC product 15283 - אלמירה-ספריי מסיכת שיער ללא שטיפה
+Fallback images attached: 1
+Upserted Shopify product #9104644407533 for WC product 15280 - אלמירה-שמפו מקצועי לשיקום השיער 500 ml
+Fallback images attached: 1
+Upserted Shopify product #9104644997357 for WC product 15274 - עפרון גבות פודרה משולב מברשת bonic
+Fallback images attached: 1
+Upserted Shopify product #9104645718253 for WC product 15271 - עפרון עיניים עמיד bonic
+Fallback images attached: 1
+Upserted Shopify product #9104646275309 for WC product 15259 - קונסילר נוזלי בוני
+Fallback images attached: 1
+Upserted Shopify product #9104646734061 for WC product 15254 - קו מתאר מקל איפור
+Fallback images attached: 1
+Upserted Shopify product #9104647225581 for WC product 15239 - צלליות נוזליות מתכתיות
+Fallback images attached: 1
+Upserted Shopify product #9104647848173 for WC product 15218 - ערכת עיניים עם ברדס
+Fallback images attached: 1
+Upserted Shopify product #9104648110317 for WC product 15215 - ערכת בחירות בוניקית לפסח
+Fallback images attached: 1
+Upserted Shopify product #9104648405229 for WC product 15212 - ערכת SPRING פסח - לבן
+Fallback images attached: 1
+Upserted Shopify product #9104648667373 for WC product 15209 - ערכת SPRING פסח - ורוד כסוף
+Fallback images attached: 1
+Upserted Shopify product #9104649027821 for WC product 15190 - ליפסטיק מט bonic
+Fallback images attached: 1
+Upserted Shopify product #9104649289965 for WC product 15187 - ערכת ליפ בוסטר
+Fallback images attached: 1
+Upserted Shopify product #9104649584877 for WC product 15184 - ערכה לוק 10 באב
+Fallback images attached: 1
+Upserted Shopify product #9104649879789 for WC product 15144 - קונסילר נוזלי Full Coverage
+Fallback images attached: 1
+Upserted Shopify product #9104650240237 for WC product 15139 - איילינר טוש bonic
+Fallback images attached: 1
+Upserted Shopify product #9104650535149 for WC product 1722 - גיפט קארד bonic
+Fallback images attached: 1
+Upserted Shopify product #9104650698989 for WC product 14358 - היילייטר סטיק Shine On
+Fallback images attached: 1
+Upserted Shopify product #9104650993901 for WC product 14360 - היילייטר סטיק Shiny Pink
+Fallback images attached: 1
+Upserted Shopify product #9104651321581 for WC product 14362 - זוג היילייטר סטיק - shine on+shiny pink
+Fallback images attached: 1
+Upserted Shopify product #9104651518189 for WC product 13282 - מסקרה בוניק Lash diva
+Fallback images attached: 1
+Upserted Shopify product #9104651780333 for WC product 12988 - ערכת All eyes on me
+Fallback images attached: 1
+Upserted Shopify product #9104652140781 for WC product 3109 - מעגל ריסים מקצועי
+Fallback images attached: 1
+Upserted Shopify product #9104652435693 for WC product 12408 - בושם לבית ואריגים SMOOTH SATIN
+Fallback images attached: 1
+Upserted Shopify product #9104652763373 for WC product 12406 - קרם גוף Frankincense & Peony
+Fallback images attached: 1
+Upserted Shopify product #9104652992749 for WC product 12404 - נר בישום שעווה טבעית בניחוח SMOOTH SATIN שחור עם מכסה
+Fallback images attached: 1
+Upserted Shopify product #9104653287661 for WC product 12402 - קרם גוף SAFRAN DE LAMANCHA
+Fallback images attached: 1
+Upserted Shopify product #9104653615341 for WC product 12400 - קרם גוף SMOOTH SATIN
+Fallback images attached: 1
+Upserted Shopify product #9104653975789 for WC product 11262 - ג'ל גבות שקוף bonic
+Fallback images attached: 1
+Upserted Shopify product #9104654303469 for WC product 11258 - סטיק קונטור dark cocoa
+Fallback images attached: 1
+Upserted Shopify product #9104654762221 for WC product 11256 - סטיק קונטור cocoa
+Fallback images attached: 1
+Upserted Shopify product #9104655122669 for WC product 11254 - סומק סטיק blush me
+Fallback images attached: 1
+Upserted Shopify product #9104655450349 for WC product 11252 - סטיק הארה light me up
+Fallback images attached: 1
+Upserted Shopify product #9104655778029 for WC product 10496 - בושם פרייבט קולקשן FRANKINCENSE & PEONY
+Fallback images attached: 1
+Upserted Shopify product #9104656171245 for WC product 10376 - מברשת פודרה פרימיום
+Fallback images attached: 1
+Upserted Shopify product #9104656400621 for WC product 10374 - מברשת שימר עגולה פרימיום
+Fallback images attached: 1
+Upserted Shopify product #9104656761069 for WC product 10372 - מברשת סומק עגולה פרימיום
+Fallback images attached: 1
+Upserted Shopify product #9104656990445 for WC product 10368 - סרום אלוורה bonic
+Fallback images attached: 1
+Upserted Shopify product #9104657318125 for WC product 9947 - סומק MAUVE הטבת מירנושקה
+Fallback images attached: 1
+Upserted Shopify product #9104657678573 for WC product 9887 - סט סומק וגלוס הטבת מירנושקה
+Fallback images attached: 1
+Upserted Shopify product #9104657809645 for WC product 9854 - סט חג המולד של אלמירה
+Fallback images attached: 1
+Upserted Shopify product #9104658071789 for WC product 9521 - פלטת Amazonas
+Fallback images attached: 1
+Upserted Shopify product #9104658399469 for WC product 9519 - פלטת Sahara
+Fallback images attached: 1
+Upserted Shopify product #9104658596077 for WC product 9214 - LIP OIL דובדבן
+Fallback images attached: 1
+Upserted Shopify product #9104658825453 for WC product 8932 - קיט פודרה ShoppingIL
+Fallback images attached: 1
+Upserted Shopify product #9104659054829 for WC product 8930 - קיט פיסול ShoppingIL
+Fallback images attached: 1
+Upserted Shopify product #9104659448045 for WC product 8923 - בושם פרייבט קולקשן SMOOTH SATIN
+Fallback images attached: 1
+Upserted Shopify product #9104659742957 for WC product 8758 - סט גלוסים 3D
+Fallback images attached: 1
+Upserted Shopify product #9104660070637 for WC product 8755 - LIP OIL תות
+Fallback images attached: 1
+Upserted Shopify product #9104660398317 for WC product 8480 - ערכת מברשות דו פרמיום bonic
+Fallback images attached: 1
+Upserted Shopify product #9104660594925 for WC product 8478 - מברשת דו איילינר/זוית
+Fallback images attached: 1
+Upserted Shopify product #9104660922605 for WC product 8475 - מברשת דו הנחה/טשטושים
+Fallback images attached: 1
+Upserted Shopify product #9104661283053 for WC product 8471 - מברשת דו סומק/ברונזר
+Fallback images attached: 1
+Upserted Shopify product #9104661545197 for WC product 8086 - סרום סקין בוסטר bonic
+Fallback images attached: 1
+Upserted Shopify product #9104661840109 for WC product 7486 - ערכת פלטת פיסול ו 2 מברשות פרימיום
+Fallback images attached: 1
+Upserted Shopify product #9104662135021 for WC product 7481 - בושם תיק bonic
+Fallback images attached: 1
+Upserted Shopify product #9104662298861 for WC product 7395 - מברשת קונסילר - מברשת 14
+Fallback images attached: 1
+Upserted Shopify product #9104662561005 for WC product 7393 - מברשת קונטור/קונטור אף - מברשת 13
+Fallback images attached: 1
+Upserted Shopify product #9104662823149 for WC product 7390 - בושם מולקולות ROSE VELVET
+Fallback images attached: 1
+Upserted Shopify product #9104663052525 for WC product 7372 - מארז טיפוח bonic
+Fallback images attached: 1
+Upserted Shopify product #9104663347437 for WC product 7355 - פלטת פיסול bonic
+Fallback images attached: 1
+Upserted Shopify product #9104663642349 for WC product 7201 - נר פרייבט קולקשן SAFRAN DE LAMANCHA
+Fallback images attached: 1
+Upserted Shopify product #9104663904493 for WC product 7198 - בושם פרייבט קולקשן VETIVER SOUL
+Fallback images attached: 1
+Upserted Shopify product #9104664166637 for WC product 6854 - תיק איפור bonic
+Fallback images attached: 1
+Upserted Shopify product #9104664396013 for WC product 6804 - מנפח שפתיים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104664559853 for WC product 6737 - FRENCH MACAROON עם גליטר מנצנץ
+Fallback images attached: 2
+Upserted Shopify product #9104664821997 for WC product 5722 - ערכת LIPS הסט המלא!
+Fallback images attached: 2
+Upserted Shopify product #9104665149677 for WC product 5720 - מכירה מוקדמת ערכת LIPS
+Fallback images attached: 2
+Upserted Shopify product #9104665477357 for WC product 5710 - פריימר שפתיים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104665772269 for WC product 5197 - בושם לשיער אלמירה
+Fallback images attached: 1
+Upserted Shopify product #9104665968877 for WC product 5195 - מסיכת שיער אלמירה
+Fallback images attached: 1
+Upserted Shopify product #9104666296557 for WC product 5183 - בושם BLU נעמה קסרי
+Fallback images attached: 1
+Upserted Shopify product #9104666493165 for WC product 5119 - אלמירה-סרום לשיער
+Fallback images attached: 1
+Upserted Shopify product #9104650240237 for WC product 5117 - איילינר טוש bonic
+Fallback images attached: 1
+Upserted Shopify product #9104667115757 for WC product 5115 - עפרון קונסילר להארות bonic
+Fallback images attached: 1
+Upserted Shopify product #9104667410669 for WC product 4901 - מסקרה 360 bonic
+Fallback images attached: 1
+Upserted Shopify product #9104667738349 for WC product 4899 - קורס איפור מקצועי
+Fallback images attached: 1
+Upserted Shopify product #9104667967725 for WC product 4897 - קורקטור כתום לטשטוש כהויות בינוניות עד כבדות – 103
+Fallback images attached: 1
+Upserted Shopify product #9104668328173 for WC product 4895 - קורקטור כתום לטשטוש כהויות קלות עד בינוניות – 102
+Fallback images attached: 1
+Upserted Shopify product #9104668786925 for WC product 3397 - COCONUT BRONZER בוניק ברונזר
+Fallback images attached: 1
+Upserted Shopify product #9104669311213 for WC product 3392 - קרם ידיים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104669868269 for WC product 4891 - מארז וטיפוח VELVET CRYSTAL
+Fallback images attached: 1
+Upserted Shopify product #9104670425325 for WC product 3386 - מארז טיפוח FRENCH MUSK
+Fallback images attached: 1
+Upserted Shopify product #9104670949613 for WC product 3385 - מארז טיפוח PATCHOULI LAVENDER VANILLA
+Fallback images attached: 1
+Upserted Shopify product #9104671572205 for WC product 3384 - נר בישום WHITE FLOWER - White collection 240gr
+Fallback images attached: 1
+Upserted Shopify product #9104672063725 for WC product 3376 - פלטת Nairobi desert
+Fallback images attached: 1
+Upserted Shopify product #9104672620781 for WC product 3375 - פלטת Dubai
+Fallback images attached: 1
+Upserted Shopify product #9104673145069 for WC product 3373 - מארז 5 מסכות פחם לניקוי עור הפנים
+Fallback images attached: 1
+Upserted Shopify product #9104673734893 for WC product 3372 - מסכת פחם לניקוי עור הפנים
+Fallback images attached: 1
+Upserted Shopify product #9104674291949 for WC product 3368 - פודרה אבקה שקופה bonic
+Fallback images attached: 1
+Upserted Shopify product #9104674881773 for WC product 3367 - סט טינט בלאש BONIC
+Fallback images attached: 1
+Upserted Shopify product #9104675406061 for WC product 3358 - קרם לחות עם מקדם הגנה לעור הפנים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104676061421 for WC product 3356 - מייקאפ TOTAL COVER 24 DEEP BITTER
+Fallback images attached: 1
+Upserted Shopify product #9104676585709 for WC product 3355 - מייקאפ TOTAL COVER 25 DEEP MOCHA
+Fallback images attached: 1
+Upserted Shopify product #9104677142765 for WC product 3352 - מברשת פודרה רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104677601517 for WC product 3351 - מברשת מייקאפ רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104678224109 for WC product 3350 - מברשת קונטור זוית רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104678715629 for WC product 3349 - מברשת קונסילר רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104679338221 for WC product 3348 - מברשת זוית עיניים רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104680026349 for WC product 3347 - מברשת הילייטר רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104680321261 for WC product 3346 - מברשת טשטוש רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104680583405 for WC product 3340 - מארז מסיר איפור דו פאזי + מים מיסלרים
+Fallback images attached: 1
+Upserted Shopify product #9104680878317 for WC product 3339 - מסיר איפור דו פאזי bonic
+Fallback images attached: 1
+Upserted Shopify product #9104681140461 for WC product 3338 - מים מיסלריים bonic
+Fallback images attached: 1
+Upserted Shopify product #9104681468141 for WC product 3336 - ג'ל שקוף לריסים ולגבות
+Fallback images attached: 1
+Upserted Shopify product #9104681763053 for WC product 3335 - בושם פרייבט קולקשן ROSE OUD
+Fallback images attached: 1
+Upserted Shopify product #9104682057965 for WC product 3326 - מסקרה בוניק Lash drama
+Fallback images attached: 1
+Upserted Shopify product #9104682320109 for WC product 3325 - מסרק ריסים
+Fallback images attached: 1
+Upserted Shopify product #9104682516717 for WC product 3324 - סרט קטיפה לשיער
+Fallback images attached: 1
+Upserted Shopify product #9104682746093 for WC product 3308 - מפיץ ריח פרייבט קולקשן ROYAL TEA – 500ml
+Fallback images attached: 1
+Upserted Shopify product #9104683106541 for WC product 3305 - נר שעוות קוקוס ROYAL TEA באגרטל מנומר גודל 10
+Fallback images attached: 1
+Upserted Shopify product #9104683368685 for WC product 4852 - נר פרייבט קולקשן DARK PASSION
+Fallback images attached: 1
+Upserted Shopify product #9104683630829 for WC product 4850 - מפיץ ריח פרייבט קולקשן FROSTED ORCHID - 180ml
+Fallback images attached: 1
+Upserted Shopify product #9104683860205 for WC product 3304 - מפיץ ריח פרייבט קולקשן DARK PASSION 500ml אגרטל מנומר
+Fallback images attached: 1
+Upserted Shopify product #9104684351725 for WC product 4848 - מפיץ ריח פרייבט קולקשן FROSTED ORCHID - 500ml
+Fallback images attached: 1
+Upserted Shopify product #9104684613869 for WC product 4846 - נר פרייבט קולקשן FROSTED ORCHID
+Fallback images attached: 1
+Upserted Shopify product #9104684876013 for WC product 3297 - מפיץ ריח גדול WHITE FLOWER עיצוב נצנץ 300 ml
+Fallback images attached: 1
+Upserted Shopify product #9104685269229 for WC product 4840 - בושם TO-GO VELVET INTENSE
+Fallback images attached: 1
+Upserted Shopify product #9104685498605 for WC product 3293 - מפיץ ריח 150ml WHITE FLOWER בעיצוב צדפים
+Fallback images attached: 1
+Upserted Shopify product #9104685859053 for WC product 4836 - בושם ESSENCE OF GOLD
+Fallback images attached: 1
+Upserted Shopify product #9104686153965 for WC product 3291 - בושם מולקולות VELVET INTENSE
+Fallback images attached: 1
+Upserted Shopify product #9104686448877 for WC product 3290 - בושם SPARKLE OF JOY
+Fallback images attached: 1
+Upserted Shopify product #9104687169773 for WC product 3288 - בושם TEMPTING NASHI
+Fallback images attached: 1
+Upserted Shopify product #9104687956205 for WC product 4830 - פלטת CALI CONTOUR DEEP
+Fallback images attached: 1
+Upserted Shopify product #9104688611565 for WC product 3284 - ברונזר babe בוניק
+Fallback images attached: 1
+Upserted Shopify product #9104689234157 for WC product 4827 - מגש גיאומטרי זהב מראה 27.5*18.5 ס"מ
+Fallback images attached: 2
+Upserted Shopify product #9104690053357 for WC product 3282 - מגש מראה עם זהב משושה 31 ס"מ
+Fallback images attached: 6
+Upserted Shopify product #9104690905325 for WC product 4820 - lip butter חמאת שיאה לשפתיים
+Fallback images attached: 1
+Upserted Shopify product #9104691364077 for WC product 3267 - מפיץ ריח פרייבט קולקשן SUMMER BLOSSOM - 180ml
+Fallback images attached: 1
+Upserted Shopify product #9104691593453 for WC product 4817 - מפיץ ריח גדול WHITE FLOWER בציפוי מטאלי כסף 300ml
+Fallback images attached: 1
+Upserted Shopify product #9104691888365 for WC product 3265 - מפיץ ריח פרייבט קולקשן PRECIOUS EBONY - 180ml
+Fallback images attached: 1
+Upserted Shopify product #9104692216045 for WC product 3264 - מפיץ ריח פרייבט קולקשן DARK PASSION 180ml
+Fallback images attached: 1
+Upserted Shopify product #9104692478189 for WC product 3258 - בושם פרייבט קולקשן OUD RENAISSANCE
+Fallback images attached: 1
+Upserted Shopify product #9104692740333 for WC product 4808 - פלטת קונטור CALI
+Fallback images attached: 1
+Upserted Shopify product #9104693133549 for WC product 3250 - מברשת צללית ביוטי בלנדר
+Fallback images attached: 4
+Upserted Shopify product #9104693657837 for WC product 3249 - גומיית שיער Invisi bobble
+Fallback images attached: 1
+Upserted Shopify product #9104694083821 for WC product 4804 - מברשת איילינר - ביוטי בלנדר
+Fallback images attached: 1
+Upserted Shopify product #9104694444269 for WC product 4801 - מברשת גבות ביוטי בלנדר
+Fallback images attached: 1
+Upserted Shopify product #9104694608109 for WC product 3247 - מברשת לאיפור מעושן ביוטי בלנדר
+Fallback images attached: 1
+Upserted Shopify product #9104694837485 for WC product 4798 - טינט לאק בלאש ורוד
+Fallback images attached: 1
+Upserted Shopify product #9104695230701 for WC product 3243 - PUMP YOUR LIPS בגוון דובדבן
+Fallback images attached: 1
+Upserted Shopify product #9104695623917 for WC product 4796 - פריימר פנים לבן bonic
+Fallback images attached: 1
+Upserted Shopify product #9104696049901 for WC product 4792 - בודי ספלאש FRENCH MUSK
+Fallback images attached: 1
+Upserted Shopify product #9104696377581 for WC product 3229 - פריימר פנים שקוף bonic
+Fallback images attached: 1
+Upserted Shopify product #9104696738029 for WC product 3228 - בודי ספלאש VELVET CRYSTAL
+Fallback images attached: 1
+Upserted Shopify product #9104697196781 for WC product 3226 - בודי ספלאש PATCHOULI LAVENDER VANILLA
+Fallback images attached: 1
+Upserted Shopify product #9104697917677 for WC product 3225 - בודי ספלאש PEACH DELIGHT
+Fallback images attached: 1
+Upserted Shopify product #9104698278125 for WC product 3219 - בושם פרייבט קולקשן BRIGHT AMBER
+Fallback images attached: 1
+Upserted Shopify product #9104698638573 for WC product 4786 - קרם עיניים Bonic Skincare
+Fallback images attached: 1
+Upserted Shopify product #9104698933485 for WC product 3210 - סרום לפנים מסדרת Bonic Skincare
+Fallback images attached: 1
+Upserted Shopify product #9104699228397 for WC product 4784 - קרם לחות מסדרת Bonic Skincare
+Fallback images attached: 1
+Upserted Shopify product #9104699654381 for WC product 3207 - קרם לילה אנטי אייג'ינג Bonic Skincare
+Fallback images attached: 1
+Upserted Shopify product #9104700047597 for WC product 3206 - סבון פנים מקציף Bonic Skincare
+Fallback images attached: 1
+Upserted Shopify product #9104700375277 for WC product 4780 - סדנת “עפעף נופל” ב zoom
+Fallback images attached: 1
+Upserted Shopify product #9104700735725 for WC product 3194 - ריסים שלישיה XS
+Fallback images attached: 1
+Upserted Shopify product #9104700997869 for WC product 4777 - ריסים שלישיה M
+Fallback images attached: 1
+Upserted Shopify product #9104701325549 for WC product 3192 - ריסים שלישיה S
+Fallback images attached: 1
+Upserted Shopify product #9104701751533 for WC product 4774 - ריסים בודדים עבים S
+Fallback images attached: 1
+Upserted Shopify product #9104702111981 for WC product 3186 - ריסים בודדים XS
+Fallback images attached: 1
+Upserted Shopify product #9104702406893 for WC product 3185 - ריסים בודדים עבים M
+Fallback images attached: 1
+Upserted Shopify product #9104702701805 for WC product 4770 - ריסים בודדים S
+Fallback images attached: 1
+Upserted Shopify product #9104702963949 for WC product 3183 - ריסים בודדים M
+Fallback images attached: 1
+Upserted Shopify product #9104703291629 for WC product 3182 - מארז 8 ריסים ב200 ש"ח
+Fallback images attached: 1
+Upserted Shopify product #9104703521005 for WC product 4763 - מחדד כפול
+Fallback images attached: 1
+Upserted Shopify product #9104703979757 for WC product 3171 - קורקטור bonic בגוון ירוק
+Fallback images attached: 1
+Upserted Shopify product #9104683630829 for WC product 4759 - מפיץ ריח פרייבט קולקשן FROSTED ORCHID - 180ml
+Fallback images attached: 1
+Upserted Shopify product #9104704667885 for WC product 3170 - קורקטור bonic בגוון כתום 104
+Fallback images attached: 1
+Upserted Shopify product #9104705028333 for WC product 3168 - מפיץ ריח פרייבט קולקשן FROSTED ORCHID - 100ml
+Fallback images attached: 1
+Upserted Shopify product #9104705323245 for WC product 4756 - פלטת Miami
+Fallback images attached: 1
+Upserted Shopify product #9104705618157 for WC product 3165 - פלטת DRAMA QUEEN
+Fallback images attached: 1
+Upserted Shopify product #9104705978605 for WC product 4752 - נר BELGIAN LINEN שיש שחור זהב
+Fallback images attached: 1
+Upserted Shopify product #9104706273517 for WC product 3161 - מפיץ ריח ענק ומרשים WHITE FLOWER עיצוב נצנץ זהב 700 ml
+Fallback images attached: 1
+Upserted Shopify product #9104706633965 for WC product 3159 - נר BELGIAN LINEN שיש לבן רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104706961645 for WC product 3158 - בושם תיק SPARKLE OF JOY
+Fallback images attached: 1
+Upserted Shopify product #9104707158253 for WC product 4748 - בושם תיק VELVET CRYSTAL
+Fallback images attached: 1
+Upserted Shopify product #9104707420397 for WC product 4745 - או דה פרפיום PEACH DELIGHT
+Fallback images attached: 1
+Upserted Shopify product #9104707682541 for WC product 4741 - מפיץ ריח 170 מ"ל MULBERRY SILK שיש שחור זהב
+Fallback images attached: 1
+Upserted Shopify product #9104707879149 for WC product 3153 - בושם תיק ESSENCE OF GOLD
+Fallback images attached: 1
+Upserted Shopify product #9104708075757 for WC product 3152 - מפיץ ריח גדול WHITE FLOWER עיצוב צדפים 340 ml
+Fallback images attached: 1
+Upserted Shopify product #9104708468973 for WC product 3150 - מפיץ ריח 170 מ"ל MULBERRY SILK שיש לבן רוז גולד
+Fallback images attached: 1
+Upserted Shopify product #9104708829421 for WC product 4737 - נר בישום ORCHID SEDUCTION כסף ביינוני מהודר עם מכסה
+Fallback images attached: 1
+Upserted Shopify product #9104709189869 for WC product 4733 - מפיץ ריח 100ml WHITE FLOWER כסף
+Fallback images attached: 1
+Upserted Shopify product #9104709484781 for WC product 3149 - קרם ידיים VELVET CRYSTAL
+Fallback images attached: 1
+Upserted Shopify product #9104709812461 for WC product 3147 - מפיץ ריח 100ml ORCHID SEDUCTION זהב
+Fallback images attached: 1
+Upserted Shopify product #9104710041837 for WC product 3146 - תחליב גוף VELVET CRYSTAL
+Fallback images attached: 1
+Upserted Shopify product #9104710336749 for WC product 4730 - מפיץ ריח 150ml WHITE FLOWER נצנץ זהב
+Fallback images attached: 1
+Upserted Shopify product #9104710697197 for WC product 3144 - מפיץ ריח גולגולת כסף 380 מ"ל WHITE FLOWER
+Fallback images attached: 1
+Upserted Shopify product #9104711024877 for WC product 3140 - מפיץ ריח גולגולת זהב 380 מ"ל WHITE FLOWER
+Fallback images attached: 1
+Upserted Shopify product #9104711352557 for WC product 4726 - מפיץ ריח גדול WHITE FLOWER עיצוב נצנץ זהב 340 ml
+Fallback images attached: 1
+Upserted Shopify product #9104711614701 for WC product 4722 - נר בישום PEACH DELIGHT - זהב בינוני מהודר עם מכסה
+Fallback images attached: 1
+Upserted Shopify product #9104711942381 for WC product 3138 - נר בישום ESSENCE OF GOLD - אננס זהב בינוני
+Fallback images attached: 1
+Upserted Shopify product #9104712335597 for WC product 3137 - נר בישום WHITE FLOWER - אננס זהב ענק
+Fallback images attached: 1
+Upserted Shopify product #9104712761581 for WC product 4718 - בושם פרייבט קולקשן BOIS DELICE
+Fallback images attached: 1
+Upserted Shopify product #9104713220333 for WC product 4716 - בושם פרייבט קולקשן SAFRAN DE LAMANCHA
+Fallback images attached: 1
+Upserted Shopify product #9104713679085 for WC product 3135 - נר בישום PEACH DELIGHT - זהב גדול מהודר עם מכסה
+Fallback images attached: 1
+Upserted Shopify product #9104714137837 for WC product 3134 - בודי ספלאש WHITE FLOWER
+Fallback images attached: 1
+Upserted Shopify product #9104714662125 for WC product 3131 - בושם מולקולות Eau de parfum VELVET CRSYTAL
+Fallback images attached: 1
+Upserted Shopify product #9104715055341 for WC product 3130 - עפרון עיניים בגוון שמנת
+Fallback images attached: 1
+Upserted Shopify product #9104715415789 for WC product 3121 - פלטת קונטור יבש
+Fallback images attached: 1
+Upserted Shopify product #9104715809005 for WC product 3117 - כרית פודרה
+Fallback images attached: 1
+Upserted Shopify product #9104716169453 for WC product 4705 - איילנר שחור עמיד במים
+Fallback images attached: 1
+Upserted Shopify product #9104716562669 for WC product 3106 - מסקרה אינפיניטי לאש סגול
+Fallback images attached: 1
+Upserted Shopify product #9104717021421 for WC product 4700 - מי מיסלר
+Fallback images attached: 1
+Upserted Shopify product #9104717218029 for WC product 4695 - סרום לפנים מעושר בויטמין C סדרה כתומה
+Fallback images attached: 1
+Upserted Shopify product #9104717512941 for WC product 3079 - קרם עיניים ויטמין C סדרה כתומה
+Fallback images attached: 1
+Upserted Shopify product #9104717840621 for WC product 3077 - קרם לחות ליום ויטמין C סדרה כתומה
+Fallback images attached: 1
+Upserted Shopify product #9104718168301 for WC product 3074 - פלטת SHINE LIKE A STAR
+Fallback images attached: 1
+Upserted Shopify product #9104718463213 for WC product 3073 - פלטת Rio
+Fallback images attached: 1
+Upserted Shopify product #9104718659821 for WC product 3071 - פודרה אבקתית בגוון טבעי bonic
+Fallback images attached: 1
+Upserted Shopify product #9104718856429 for WC product 3066 - מסקרה לריסים מסדרת ה NUDE
+Fallback images attached: 1
+Upserted Shopify product #9104719085805 for WC product 4687 - עפרון היילייטר NUDE
+Fallback images attached: 1
+Upserted Shopify product #9104719347949 for WC product 3065 - עפרון קונטור גוון דבש מסדרת ה NUDE
+Fallback images attached: 1
+Upserted Shopify product #9104719610093 for WC product 4685 - סומק אפוי אפרסק טבעי מסדרת ה NUDE
+Fallback images attached: 1
+Upserted Shopify product #9104720036077 for WC product 3060 - טריו אפוי סומק/ברונזר/היילייטר NUDE
+Fallback images attached: 1
+Upserted Shopify product #9104720199917 for WC product 4682 - פלטת צלליות בוני SMOKIN' HOT
+Fallback images attached: 5
+Upserted Shopify product #9104720625901 for WC product 3039 - קופסת ביוטי בוני
+Fallback images attached: 1
+Upserted Shopify product #9104721117421 for WC product 4679 - סומק סטארדאסט 108
+Fallback images attached: 1
+Upserted Shopify product #9104721314029 for WC product 4675 - קרם ירוק CC לטשטוש פגמים
+Fallback images attached: 1
+Upserted Shopify product #9104721674477 for WC product 3021 - קרם צהוב CC לטשטוש פגמים
+Fallback images attached: 1
+Upserted Shopify product #9104721936621 for WC product 3020 - קרם סגול CC לטשטוש פגמים
+Fallback images attached: 1
+Upserted Shopify product #9104722395373 for WC product 3018 - קרם אפרסק CC מנטרל כתמי פיגמנטציה
+Fallback images attached: 1
+Upserted Shopify product #9104722657517 for WC product 3010 - פריימר למראה שזוף
+Fallback images attached: 1
+Upserted Shopify product #9104723050733 for WC product 3001 - אמפולה של חומצה היאלורונית
+Fallback images attached: 2
+Upserted Shopify product #9104723378413 for WC product 4670 - Beauty Blender Solid - סבון ניקוי
+Fallback images attached: 2
+Upserted Shopify product #9104723738861 for WC product 4668 - ספוג ביוטי בלנדר מקורי
+Fallback images attached: 1
+Upserted Shopify product #9104724033773 for WC product 2973 - עיפרון עמיד בחום
+Fallback images attached: 1
+Upserted Shopify product #9104724295917 for WC product 2972 - פריימר ריסים
+Fallback images attached: 1
+Upserted Shopify product #9104724558061 for WC product 4663 - פריימר עיניים
+Fallback images attached: 1
+Upserted Shopify product #9104724820205 for WC product 2970 - פריימר שפתיים
+Fallback images attached: 1
+Upserted Shopify product #9104725115117 for WC product 2958 - מברשת קונטור וקונסילר - מספר 7
+Fallback images attached: 1
+Upserted Shopify product #9104725246189 for WC product 4657 - פריימר פנים מט
+Fallback images attached: 1
+Upserted Shopify product #9104725606637 for WC product 2945 - פריימר פנים זוהר (פנינה)
+Fallback images attached: 1
+Upserted Shopify product #9104725934317 for WC product 2944 - פריימר פנים GLOW
+Fallback images attached: 1
+Upserted Shopify product #9104726098157 for WC product 2942 - ספריי מקבע איפור
+Fallback images attached: 1
+Upserted Shopify product #9104726393069 for WC product 4652 - מברשת מייקאפ - מספר 12
+Fallback images attached: 1
+Upserted Shopify product #9104726786285 for WC product 2890 - איילינר ג'ל bonic
+Fallback images attached: 1
+Upserted Shopify product #9104727179501 for WC product 2889 - סט 12 מברשות איפור מקצועיות
+Fallback images attached: 1
+Upserted Shopify product #9104727507181 for WC product 4648 - מברשת סומק - מספר 9
+Fallback images attached: 1
+Upserted Shopify product #9104727834861 for WC product 2887 - מברשת שימר והייליטר - מספר 11
+Fallback images attached: 1
+Upserted Shopify product #9104728097005 for WC product 2886 - מברשות זוית - גבות/עיניים/איליינר - מספר 10
+Fallback images attached: 1
+Upserted Shopify product #9104728457453 for WC product 2884 - מברשת פודרה/ברונזר גדולה - מספר 8
+Fallback images attached: 1
+Upserted Shopify product #9104728817901 for WC product 4644 - מברשת תיחום עיניים - מספר 5
+Fallback images attached: 1
+Upserted Shopify product #9104729112813 for WC product 4640 - מברשת טשטוש לעיניים - מספר 2
+Fallback images attached: 1
+Upserted Shopify product #9104729473261 for WC product 2883 - מברשת צללית שטוחה - מספר 6
+Fallback images attached: 1
+Upserted Shopify product #9104729899245 for WC product 2881 - מברשת שפתיים - מספר 4
+Fallback images attached: 1
+Upserted Shopify product #9104730226925 for WC product 2880 - מברשת קרמבו - מספר 3
+Fallback images attached: 1
+Upserted Shopify product #9104730587373 for WC product 2878 - מברשת איליינר - מספר 1
+Fallback images attached: 1
+Upserted Shopify product #9104730849517 for WC product 2839 - אבקה שקופה של Golden Rose
+Fallback images attached: 1
+Upserted Shopify product #9104731111661 for WC product 2837 - פלטת Strobing מנצנצת
+Fallback images attached: 1
+Upserted Shopify product #9104731406573 for WC product 4635 - מסקרה דרמטית
+Fallback images attached: 1
+Upserted Shopify product #9104731734253 for WC product 2833 - מסקרה פנורמית
+Fallback images attached: 1
+Upserted Shopify product #9104731963629 for WC product 2831 - אייליינר שחור עמיד
+Fallback images attached: 1
+Upserted Shopify product #9104732324077 for WC product 4631 - פיסול ועיצוב לוחות מתכות
+Done. Migrated 317/334 products.

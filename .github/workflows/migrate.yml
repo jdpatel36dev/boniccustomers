@@ -1,0 +1,90 @@
+name: Woo to Shopify Migration
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_customers:
+        description: "Run customers (registered) migration"
+        required: false
+        default: "true"
+        type: boolean
+      run_guest_customers:
+        description: "Create customers from orders (guest emails)"
+        required: false
+        default: "true"
+        type: boolean
+      run_orders:
+        description: "Run orders migration"
+        required: false
+        default: "false"
+        type: boolean
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Prepare state dir
+        run: |
+          mkdir -p ./state
+
+      - name: Run customers (registered)
+        if: ${{ inputs.run_customers == true }}
+        env:
+          WC_SITE_URL: ${{ secrets.WC_SITE_URL }}
+          WC_CONSUMER_KEY: ${{ secrets.WC_CONSUMER_KEY }}
+          WC_CONSUMER_SECRET: ${{ secrets.WC_CONSUMER_SECRET }}
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_ADMIN_API_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ADMIN_API_ACCESS_TOKEN }}
+          SHOPIFY_REST_MIN_INTERVAL_SEC: '1.0'
+        run: |
+          python migrate_customers_woocommerce_to_shopify.py --state-file ./state/state_customers.json | tee customers.log
+
+      - name: Run customers from orders (guest emails)
+        if: ${{ inputs.run_guest_customers == true }}
+        env:
+          WC_SITE_URL: ${{ secrets.WC_SITE_URL }}
+          WC_CONSUMER_KEY: ${{ secrets.WC_CONSUMER_KEY }}
+          WC_CONSUMER_SECRET: ${{ secrets.WC_CONSUMER_SECRET }}
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_ADMIN_API_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ADMIN_API_ACCESS_TOKEN }}
+          SHOPIFY_REST_MIN_INTERVAL_SEC: '1.0'
+        run: |
+          python migrate_customers_from_orders.py --state-file ./state/state_customers_from_orders.json | tee customers_from_orders.log
+
+      - name: Run orders (optional)
+        if: ${{ inputs.run_orders == true }}
+        env:
+          WC_SITE_URL: ${{ secrets.WC_SITE_URL }}
+          WC_CONSUMER_KEY: ${{ secrets.WC_CONSUMER_KEY }}
+          WC_CONSUMER_SECRET: ${{ secrets.WC_CONSUMER_SECRET }}
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_ADMIN_API_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ADMIN_API_ACCESS_TOKEN }}
+          SHOPIFY_REST_MIN_INTERVAL_SEC: '1.0'
+        run: |
+          python migrate_orders_woocommerce_to_shopify.py --state-file ./state/state_orders.json --mark-paid --close | tee orders.log
+
+      - name: Upload logs and state
+        uses: actions/upload-artifact@v4
+        with:
+          name: migration-logs-and-state
+          path: |
+            customers.log
+            customers_from_orders.log
+            orders.log
+            state/
+
+
